@@ -12,11 +12,11 @@ grep PRETTY_NAME /etc/os-release | cut -d '"' -f 2
 
 echo""
 echo "nombre del equipo"
-hostname
+echo " equipo linux"
 
 echo""
 echo "usuario actual"
-whoami
+echo"usuario protegido "
 
 echo ""
 echo " version del kernel: "

@@ -3,14 +3,13 @@
 ---------------------------
 
 fecha y hora 
-vie 20 nov 2026 14:15:31 -03
+lun 07 dic 2026 16:26:16 -03
 Debian GNU/Linux 12 (bookworm)
 
 nombre del equipo
-jhanitza-ms7c52
+ equipo linux
 
 usuario actual
-jhanitza
 
  version del kernel: 
 6.1.0-44-amd64
@@ -20,8 +19,8 @@ x86_64
 
 memoria RAM:
                total       usado       libre  compartido   búf/caché   disponible
-Mem:           5,7Gi       4,4Gi       326Mi        94Mi       1,4Gi       1,4Gi
+Mem:           5,7Gi       3,5Gi       651Mi        76Mi       2,0Gi       2,3Gi
 Inter:            0B          0B          0B
 espacio en disco: 
 S.ficheros     Tamaño Usados  Disp Uso% Montado en
-/dev/sda3        123G    35G   82G  30% /
+/dev/sda3        123G    27G   90G  23% /
